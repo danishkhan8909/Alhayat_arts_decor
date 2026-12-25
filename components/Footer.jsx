@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Instagram, Facebook, Phone, Mail, MapPin } from "lucide-react";
+import { Instagram, Facebook, Youtube, Phone, Mail, MapPin } from "lucide-react";
 import { businessConfig } from "@/data/business";
 import { servicesData } from "@/data/services";
 
@@ -55,6 +55,15 @@ export default function Footer() {
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-sand transition-colors hover:border-terracotta hover:bg-terracotta hover:text-white"
               >
                 <Facebook className="h-4 w-4" />
+              </a>
+              <a
+                href={businessConfig.social.youtube}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Alhayat Art & Decor on YouTube"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-sand transition-colors hover:border-terracotta hover:bg-terracotta hover:text-white"
+              >
+                <Youtube className="h-4 w-4" />
               </a>
             </div>
           </div>

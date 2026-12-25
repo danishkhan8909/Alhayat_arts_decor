@@ -30,10 +30,11 @@ export const businessConfig = {
   // Google Maps placeholder link
   googleMapsUrl: "https://maps.google.com/?q=Alhayat+Design+Studio",
 
-  // Social media placeholders
+  // Social media links
   social: {
-    instagram: "https://instagram.com/alhayatdesignstudio",
-    facebook: "https://facebook.com/alhayatdesignstudio",
+    instagram: "https://instagram.com/alhayatartanddecor",
+    facebook: "https://facebook.com/alhayatartanddecor",
+    youtube: "https://youtube.com/@alhayatartanddecor",
   },
 };
 
