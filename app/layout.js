@@ -15,6 +15,9 @@ export const metadata = {
     "Wall Decoration",
     "Interior Designing",
   ],
+  icons: {
+    icon: "/logo/alhayat-logo.svg",
+  },
   openGraph: {
     title: `${businessConfig.name} | Transform Your Space with Art & Creativity`,
     description: businessConfig.description,

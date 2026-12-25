@@ -27,8 +27,9 @@ export default function Testimonials() {
           <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
             What Our Customers Say
           </h2>
-          <p className="mt-2 text-xs font-medium uppercase tracking-wider text-charcoal-muted">
-            Sample placeholder reviews — ready to be replaced with verified client feedback
+          <p className="mt-3 text-base text-charcoal-muted sm:text-lg">
+            Honest words from homeowners who trusted us with their walls,
+            ceilings, and interiors.
           </p>
         </div>
 

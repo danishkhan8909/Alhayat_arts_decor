@@ -19,8 +19,8 @@ export const businessConfig = {
   phoneDisplay: "+91 98199 16526",
   phoneHref: "tel:+919819916526",
 
-  // Email placeholder
-  email: "contact@alhayatdesignstudio.example",
+  // Business email
+  email: "siddiquinasru215@gmail.com",
 
   // Business address placeholder
   address: "Shop No. 12, Craft & Decor Market, Main Road (Address Placeholder)",

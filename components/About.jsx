@@ -32,7 +32,7 @@ export default function About() {
               <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-sand/60 bg-beige">
                 <img
                   src="/images/owner-alhayat.jpg"
-                  alt="Founder of Alhayat Art & Decor"
+                  alt="Nasru Siddique — Founder of Alhayat Art & Decor"
                   className="h-full w-full object-cover object-top brightness-[1.03] contrast-[1.06] saturate-[1.04] transition-transform duration-700 hover:scale-105"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal/25 via-transparent to-transparent" />
@@ -41,7 +41,10 @@ export default function About() {
                 <p className="text-xs font-semibold uppercase tracking-widest text-terracotta">
                   Founder • Alhayat Art &amp; Decor
                 </p>
-                <p className="mt-1 font-serif text-base font-semibold text-charcoal">
+                <p className="mt-1 font-serif text-lg font-bold text-charcoal">
+                  Nasru Siddique
+                </p>
+                <p className="mt-0.5 text-sm font-medium text-charcoal">
                   Hands-On Craftsmanship &amp; Personal Supervision
                 </p>
                 <p className="mt-1 text-sm text-charcoal-muted">

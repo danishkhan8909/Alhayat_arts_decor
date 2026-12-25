@@ -1,0 +1,49 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alhayat Art &amp; Decor Logo">
+  <defs>
+    <linearGradient id="alhayatBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B2624" />
+      <stop offset="100%" stop-color="#191615" />
+    </linearGradient>
+    <linearGradient id="terracottaGold" x1="16" y1="14" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E08E6B" />
+      <stop offset="50%" stop-color="#B85D3B" />
+      <stop offset="100%" stop-color="#974729" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rich Charcoal Badge -->
+  <rect width="64" height="64" rx="14" fill="url(#alhayatBg)" />
+  <!-- Delicate Inner Architectural Frame -->
+  <rect x="4.5" y="4.5" width="55" height="55" rx="10.5" stroke="url(#terracottaGold)" stroke-opacity="0.45" stroke-width="1" />
+
+  <!-- Decorative Architectural Arch -->
+  <path
+    d="M15 47V29C15 19.6112 22.6112 12 32 12C41.3888 12 49 19.6112 49 29V47"
+    stroke="url(#terracottaGold)"
+    stroke-width="1.6"
+    stroke-linecap="round"
+    stroke-opacity="0.85"
+  />
+
+  <!-- Sculpted 'A' Monogram -->
+  <path
+    d="M20.5 46L32 19.5L43.5 46"
+    stroke="#FAF7F2"
+    stroke-width="2.8"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- Brushstroke Crossbar -->
+  <path
+    d="M24 37.5C27.5 35.8 36.5 35.8 40 37.5"
+    stroke="url(#terracottaGold)"
+    stroke-width="2.8"
+    stroke-linecap="round"
+  />
+
+  <!-- Apex Diamond Accent -->
+  <path
+    d="M32 7.5L34.2 10L32 12.5L29.8 10L32 7.5Z"
+    fill="#E08E6B"
+  />
+</svg>
