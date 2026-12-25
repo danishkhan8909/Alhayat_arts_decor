@@ -24,7 +24,7 @@ export default function Services() {
         <div className="mt-14 grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {servicesData.map((service) => {
             const waHref = getWhatsAppUrl(
-              `Hello Alhayat Design Studio, I am interested in your ${service.enquirySubject}. Please share more details.`
+              `Hello Alhayat Art & Decor, I am interested in your ${service.enquirySubject}. Please share more details.`
             );
 
             return (

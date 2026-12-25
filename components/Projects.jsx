@@ -152,7 +152,7 @@ export default function Projects() {
               <div className="flex justify-end pt-1">
                 <a
                   href={getWhatsAppUrl(
-                    `Hello Alhayat Design Studio, I liked the "${selectedProject.title}" project and would like to discuss a similar design for my space.`
+                    `Hello Alhayat Art & Decor, I liked the "${selectedProject.title}" project and would like to discuss a similar design for my space.`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

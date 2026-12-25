@@ -32,7 +32,7 @@ export default function About() {
               <div className="aspect-[4/5] w-full overflow-hidden">
                 <img
                   src="/images/about-craftsman.jpg"
-                  alt="Artisan applying warm Venetian plaster wall texture at Alhayat Design Studio"
+                  alt="Artisan applying warm Venetian plaster wall texture at Alhayat Art & Decor"
                   className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
                 />
               </div>
@@ -51,13 +51,13 @@ export default function About() {
           <div className="lg:col-span-7 space-y-8">
             <div className="space-y-4">
               <span className="inline-block text-xs font-semibold uppercase tracking-widest text-terracotta">
-                About Alhayat Design Studio
+                About Alhayat Art & Decor
               </span>
               <h2 className="font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
                 Creativity That Transforms Spaces
               </h2>
               <p className="text-base leading-relaxed text-charcoal-muted sm:text-lg">
-                At Alhayat Design Studio, we turn ordinary spaces into beautiful
+                At Alhayat Art & Decor, we turn ordinary spaces into beautiful
                 environments through creative painting, POP work and customized
                 interior designs. We focus on quality workmanship, creative
                 ideas and customer satisfaction.

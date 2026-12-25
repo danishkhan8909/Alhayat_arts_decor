@@ -27,7 +27,7 @@ export default function Navbar() {
         >
           <img
             src="/logo/alhayat-logo.svg"
-            alt="Alhayat Design Studio"
+            alt="Alhayat Art & Decor"
             width={40}
             height={40}
             className="h-10 w-10 shrink-0 rounded-lg"

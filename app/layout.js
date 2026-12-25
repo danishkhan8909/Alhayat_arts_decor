@@ -4,9 +4,9 @@ import { businessConfig } from "@/data/business";
 export const metadata = {
   title: `${businessConfig.name} | Painting, POP False Ceiling & Interior Design`,
   description:
-    "Alhayat Design Studio offers bespoke interior & exterior painting, POP & gypsum false ceilings, decorative wall textures, and home interior design services.",
+    "Alhayat Art & Decor offers bespoke interior & exterior painting, POP & gypsum false ceilings, decorative wall textures, and home interior design services.",
   keywords: [
-    "Alhayat Design Studio",
+    "Alhayat Art & Decor",
     "Interior Painting",
     "Exterior Painting",
     "POP False Ceiling",

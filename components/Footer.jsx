@@ -40,7 +40,7 @@ export default function Footer() {
                 href={businessConfig.social.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Alhayat Design Studio on Instagram"
+                aria-label="Alhayat Art & Decor on Instagram"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-sand transition-colors hover:border-terracotta hover:bg-terracotta hover:text-white"
               >
                 <Instagram className="h-4 w-4" />
@@ -49,7 +49,7 @@ export default function Footer() {
                 href={businessConfig.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Alhayat Design Studio on Facebook"
+                aria-label="Alhayat Art & Decor on Facebook"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-sand transition-colors hover:border-terracotta hover:bg-terracotta hover:text-white"
               >
                 <Facebook className="h-4 w-4" />

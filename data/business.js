@@ -1,11 +1,11 @@
 /**
- * Central Business Configuration for ALHAYAT DESIGN STUDIO.
+ * Central Business Configuration for Alhayat Art & Decor.
  * Update the placeholder values below with your actual business contact details.
  */
 
 export const businessConfig = {
-  name: "ALHAYAT DESIGN STUDIO",
-  shortName: "Alhayat Design",
+  name: "Alhayat Art & Decor",
+  shortName: "Alhayat Art & Decor",
   tagline: "Painting • POP & False Ceiling • Interior Design",
   description:
     "Local creative studio specializing in interior & exterior painting, POP false ceilings, decorative wall textures, and bespoke home interior design.",
@@ -13,7 +13,7 @@ export const businessConfig = {
   // IMPORTANT: Enter your WhatsApp number with country code, no '+' or spaces (e.g., "919876543210")
   whatsappNumber: "910000000000",
   defaultWhatsAppMessage:
-    "Hello Alhayat Design Studio, I would like to enquire about your painting, POP, or interior design services.",
+    "Hello Alhayat Art & Decor, I would like to enquire about your painting, POP, or interior design services.",
 
   // Phone number for Call Now button (placeholder)
   phoneDisplay: "+91 00000 00000",
