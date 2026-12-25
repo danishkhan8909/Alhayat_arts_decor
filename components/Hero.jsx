@@ -1,6 +1,68 @@
+"use client";
+
+import { useState, useEffect } from "react";
 import { ArrowRight, Sparkles } from "lucide-react";
 
+const heroSlides = [
+  {
+    src: "/images/hero-living-room.jpg",
+    alt: "Modern living room with warm terracotta limewash wall texture and POP false ceiling",
+    category: "Wall Texture & POP",
+    title: "Terracotta Limewash & Cove POP Ceiling",
+  },
+  {
+    src: "/images/service-painting.jpg",
+    alt: "Smooth interior wall painting with warm earthy accent wall",
+    category: "Painting Services",
+    title: "Interior Matte & Accent Wall Painting",
+  },
+  {
+    src: "/images/service-pop-ceiling.jpg",
+    alt: "Layered gypsum and POP false ceiling with warm cove LED lighting",
+    category: "POP & False Ceiling",
+    title: "Layered Gypsum & Cove Lighting Ceiling",
+  },
+  {
+    src: "/images/service-wall-decor.jpg",
+    alt: "Custom vertical fluted wall panels with architectural lighting",
+    category: "Wall Art & Decor",
+    title: "Fluted Panel & Decorative Feature Wall",
+  },
+  {
+    src: "/images/service-interior.jpg",
+    alt: "Serene master bedroom interior design with wall moldings and warm palette",
+    category: "Interior Design",
+    title: "Bespoke Home & Bedroom Interior Design",
+  },
+  {
+    src: "/images/gallery-venetian-texture.jpg",
+    alt: "Artisanal Venetian plaster wall texture finish",
+    category: "Wall Texture",
+    title: "Artisanal Venetian Plaster Finish",
+  },
+  {
+    src: "/images/gallery-exterior-paint.jpg",
+    alt: "Weather-resistant exterior villa facade painting",
+    category: "Exterior Painting",
+    title: "Weatherproof Exterior Facade Painting",
+  },
+];
+
 export default function Hero() {
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+
+  useEffect(() => {
+    if (isPaused) return;
+    const timer = setInterval(() => {
+      setActiveIndex((prev) => (prev + 1) % heroSlides.length);
+    }, 1000);
+
+    return () => clearInterval(timer);
+  }, [isPaused]);
+
+  const currentSlide = heroSlides[activeIndex];
+
   return (
     <section
       id="home"
@@ -65,25 +127,56 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right Large Hero Photograph */}
+          {/* Right Large Hero Photograph Carousel */}
           <div className="lg:col-span-6">
-            <div className="relative overflow-hidden rounded-3xl border border-sand/80 bg-beige shadow-xl">
-              <div className="aspect-[4/3] w-full overflow-hidden sm:aspect-[16/12] lg:aspect-[5/4]">
-                <img
-                  src="/images/hero-living-room.jpg"
-                  alt="Modern living room with warm terracotta textured accent wall and POP false ceiling"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-                />
+            <div
+              className="relative overflow-hidden rounded-3xl border border-sand/80 bg-beige shadow-xl"
+              onMouseEnter={() => setIsPaused(true)}
+              onMouseLeave={() => setIsPaused(false)}
+            >
+              <div className="relative aspect-[4/3] w-full overflow-hidden sm:aspect-[16/12] lg:aspect-[5/4]">
+                {heroSlides.map((slide, idx) => (
+                  <img
+                    key={slide.src}
+                    src={slide.src}
+                    alt={slide.alt}
+                    className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${
+                      idx === activeIndex ? "opacity-100" : "opacity-0 pointer-events-none"
+                    }`}
+                  />
+                ))}
               </div>
 
               {/* Minimal Floating Caption Card */}
-              <div className="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/40 bg-cream/90 p-4 backdrop-blur-md sm:bottom-6 sm:left-6 sm:right-auto sm:max-w-xs">
-                <p className="text-xs font-semibold uppercase tracking-wider text-terracotta">
-                  Featured Finish
-                </p>
-                <p className="mt-0.5 font-serif text-base font-semibold text-charcoal">
-                  Terracotta Limewash &amp; Cove POP Ceiling
-                </p>
+              <div className="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3 sm:bottom-6 sm:left-6 sm:right-6">
+                <div className="rounded-2xl border border-white/40 bg-cream/90 p-4 backdrop-blur-md sm:max-w-xs">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-terracotta">
+                    {currentSlide.category}
+                  </p>
+                  <p className="mt-0.5 font-serif text-base font-semibold text-charcoal">
+                    {currentSlide.title}
+                  </p>
+                </div>
+
+                {/* Slide Indicator Dots */}
+                <div
+                  className="hidden items-center gap-1.5 rounded-full border border-white/40 bg-cream/85 px-3 py-2 backdrop-blur-md sm:flex"
+                  aria-label="Hero slide indicators"
+                >
+                  {heroSlides.map((slide, idx) => (
+                    <button
+                      key={slide.src}
+                      type="button"
+                      onClick={() => setActiveIndex(idx)}
+                      aria-label={`Show ${slide.category}`}
+                      className={`h-2 rounded-full transition-all duration-300 ${
+                        idx === activeIndex
+                          ? "w-5 bg-terracotta"
+                          : "w-2 bg-charcoal/25 hover:bg-charcoal/50"
+                      }`}
+                    />
+                  ))}
+                </div>
               </div>
             </div>
           </div>
