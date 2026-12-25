@@ -32,9 +32,9 @@ export const businessConfig = {
 
   // Social media links
   social: {
-    instagram: "https://instagram.com/alhayatartanddecor",
-    facebook: "https://facebook.com/alhayatartanddecor",
-    youtube: "https://youtube.com/@alhayatartanddecor",
+    instagram: "https://www.instagram.com/aav2978/?utm_source=qr&r=nametag",
+    facebook: "https://www.facebook.com/share/1L1Dt1YuHX/",
+    youtube: "https://youtube.com/@nasrusiddiqui-q5w?si=iAtkQyJmA_iwkDtQ",
   },
 };
 
