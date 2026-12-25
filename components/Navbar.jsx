@@ -1,28 +1,31 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X, MessageCircle } from "lucide-react";
 import { businessConfig, getWhatsAppUrl } from "@/data/business";
 
 const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Our Designs", href: "#designs" },
-  { label: "Projects", href: "#projects" },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
+  { label: "Our Designs", href: "/designs" },
+  { label: "Projects", href: "/projects" },
+  { label: "Testimonials", href: "/testimonials" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const pathname = usePathname();
 
   return (
     <header className="sticky top-0 z-40 border-b border-sand/70 bg-cream/95 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
         {/* Brand Logo */}
-        <a
-          href="#home"
+        <Link
+          href="/"
           className="flex items-center gap-3 focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta rounded-lg"
         >
           <img
@@ -40,19 +43,24 @@ export default function Navbar() {
               Painting • POP • Interiors
             </span>
           </div>
-        </a>
+        </Link>
 
         {/* Desktop Navigation */}
         <nav aria-label="Main Navigation" className="hidden items-center gap-6 lg:flex">
-          {navLinks.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className="text-sm font-medium text-charcoal-muted transition-colors hover:text-terracotta focus:outline-none focus-visible:text-terracotta"
-            >
-              {item.label}
-            </a>
-          ))}
+          {navLinks.map((item) => {
+            const isActive = pathname === item.href;
+            return (
+              <Link
+                key={item.href}
+                href={item.href}
+                className={`text-sm font-medium transition-colors hover:text-terracotta focus:outline-none focus-visible:text-terracotta ${
+                  isActive ? "text-terracotta" : "text-charcoal-muted"
+                }`}
+              >
+                {item.label}
+              </Link>
+            );
+          })}
         </nav>
 
         {/* Desktop WhatsApp CTA + Mobile Menu Toggle */}
@@ -83,16 +91,21 @@ export default function Navbar() {
       {mobileOpen && (
         <div className="border-t border-sand/70 bg-cream px-4 py-4 lg:hidden animate-fade-in">
           <nav aria-label="Mobile Navigation" className="flex flex-col gap-1">
-            {navLinks.map((item) => (
-              <a
-                key={item.href}
-                href={item.href}
-                onClick={() => setMobileOpen(false)}
-                className="rounded-lg px-3 py-2.5 text-base font-medium text-charcoal transition-colors hover:bg-beige hover:text-terracotta"
-              >
-                {item.label}
-              </a>
-            ))}
+            {navLinks.map((item) => {
+              const isActive = pathname === item.href;
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMobileOpen(false)}
+                  className={`rounded-lg px-3 py-2.5 text-base font-medium transition-colors hover:bg-beige hover:text-terracotta ${
+                    isActive ? "bg-beige text-terracotta" : "text-charcoal"
+                  }`}
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
             <a
               href={getWhatsAppUrl()}
               target="_blank"

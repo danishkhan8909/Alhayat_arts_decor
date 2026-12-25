@@ -28,17 +28,21 @@ export default function About() {
         <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Left Image */}
           <div className="lg:col-span-5">
-            <div className="relative overflow-hidden rounded-3xl border border-sand bg-beige shadow-lg">
-              <div className="aspect-[4/5] w-full overflow-hidden">
+            <div className="relative overflow-hidden rounded-3xl border border-sand bg-cream p-3 shadow-xl">
+              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-sand/60 bg-beige">
                 <img
-                  src="/images/about-craftsman.jpg"
-                  alt="Artisan applying warm Venetian plaster wall texture at Alhayat Art & Decor"
-                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  src="/images/owner-alhayat.jpg"
+                  alt="Founder of Alhayat Art & Decor"
+                  className="h-full w-full object-cover object-top brightness-[1.03] contrast-[1.06] saturate-[1.04] transition-transform duration-700 hover:scale-105"
                 />
+                <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal/25 via-transparent to-transparent" />
               </div>
-              <div className="border-t border-sand bg-cream px-6 py-4">
+              <div className="px-4 pt-4 pb-2">
                 <p className="text-xs font-semibold uppercase tracking-widest text-terracotta">
-                  Hands-On Craftsmanship
+                  Founder • Alhayat Art &amp; Decor
+                </p>
+                <p className="mt-1 font-serif text-base font-semibold text-charcoal">
+                  Hands-On Craftsmanship &amp; Personal Supervision
                 </p>
                 <p className="mt-1 text-sm text-charcoal-muted">
                   Every wall and ceiling is shaped with care, precision, and an artist&apos;s eye.

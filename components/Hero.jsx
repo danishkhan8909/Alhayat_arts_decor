@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { ArrowRight, Sparkles } from "lucide-react";
 
 const heroSlides = [
@@ -88,20 +89,20 @@ export default function Hero() {
             </p>
 
             <div className="flex flex-col gap-3.5 pt-2 sm:flex-row sm:items-center">
-              <a
-                href="#designs"
+              <Link
+                href="/designs"
                 className="inline-flex items-center justify-center gap-2 rounded-full bg-charcoal px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-terracotta hover:shadow-md"
               >
                 <span>Explore Our Work</span>
                 <ArrowRight className="h-4 w-4" />
-              </a>
+              </Link>
 
-              <a
-                href="#contact"
+              <Link
+                href="/contact"
                 className="inline-flex items-center justify-center rounded-full border border-charcoal/20 bg-white px-7 py-3.5 text-sm font-semibold text-charcoal transition-all hover:border-terracotta hover:text-terracotta"
               >
                 Get in Touch
-              </a>
+              </Link>
             </div>
 
             {/* Subtle Craftsmanship Highlights */}

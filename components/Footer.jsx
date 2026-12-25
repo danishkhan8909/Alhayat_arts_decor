@@ -1,14 +1,15 @@
+import Link from "next/link";
 import { Instagram, Facebook, Phone, Mail, MapPin } from "lucide-react";
 import { businessConfig } from "@/data/business";
 import { servicesData } from "@/data/services";
 
 const quickLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About Us", href: "#about" },
-  { label: "Our Services", href: "#services" },
-  { label: "Our Designs", href: "#designs" },
-  { label: "Recent Projects", href: "#projects" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "About Us", href: "/about" },
+  { label: "Our Services", href: "/services" },
+  { label: "Our Designs", href: "/designs" },
+  { label: "Recent Projects", href: "/projects" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function Footer() {
@@ -65,12 +66,12 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm text-sand/80">
               {quickLinks.map((link) => (
                 <li key={link.href}>
-                  <a
+                  <Link
                     href={link.href}
                     className="transition-colors hover:text-terracotta"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -84,12 +85,12 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-sm text-sand/80">
               {servicesData.map((service) => (
                 <li key={service.id}>
-                  <a
-                    href="#services"
+                  <Link
+                    href="/services"
                     className="transition-colors hover:text-terracotta"
                   >
                     {service.title}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
