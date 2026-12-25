@@ -11,13 +11,13 @@ export const businessConfig = {
     "Local creative studio specializing in interior & exterior painting, POP false ceilings, decorative wall textures, and bespoke home interior design.",
 
   // IMPORTANT: Enter your WhatsApp number with country code, no '+' or spaces (e.g., "919876543210")
-  whatsappNumber: "910000000000",
+  whatsappNumber: "919819916526",
   defaultWhatsAppMessage:
     "Hello Alhayat Art & Decor, I would like to enquire about your painting, POP, or interior design services.",
 
-  // Phone number for Call Now button (placeholder)
-  phoneDisplay: "+91 00000 00000",
-  phoneHref: "tel:+910000000000",
+  // Phone number for Call Now button
+  phoneDisplay: "+91 98199 16526",
+  phoneHref: "tel:+919819916526",
 
   // Email placeholder
   email: "contact@alhayatdesignstudio.example",
