@@ -28,7 +28,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className="bg-cream text-charcoal selection:bg-terracotta selection:text-white">
+      <body
+        suppressHydrationWarning
+        className="bg-cream text-charcoal selection:bg-terracotta selection:text-white"
+      >
         {children}
       </body>
     </html>

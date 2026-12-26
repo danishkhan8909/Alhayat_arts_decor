@@ -124,7 +124,16 @@ export default function Contact() {
                   <Mail className="mt-0.5 h-4 w-4 shrink-0 text-terracotta" />
                   <div>
                     <p className="font-semibold text-charcoal">Email</p>
-                    <p>{businessConfig.email}</p>
+                    <a
+                      href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+                        businessConfig.email
+                      )}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="break-all transition-colors hover:text-terracotta hover:underline"
+                    >
+                      {businessConfig.email}
+                    </a>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
