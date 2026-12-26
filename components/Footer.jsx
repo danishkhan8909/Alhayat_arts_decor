@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Instagram, Facebook, Youtube, Phone, Mail, MapPin } from "lucide-react";
 import { businessConfig } from "@/data/business";
 import { servicesData } from "@/data/services";
+import EmailLink from "@/components/EmailLink";
 
 const quickLinks = [
   { label: "Home", href: "/" },
@@ -118,12 +119,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-terracotta" />
-                <a
-                  href={`mailto:${businessConfig.email}`}
-                  className="break-all transition-colors hover:text-terracotta hover:underline"
-                >
-                  {businessConfig.email}
-                </a>
+                <EmailLink className="break-all transition-colors hover:text-terracotta hover:underline" />
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-terracotta" />

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Phone, MessageCircle, MapPin, Mail, Clock, ExternalLink, Send } from "lucide-react";
 import { businessConfig, getWhatsAppUrl } from "@/data/business";
 import { servicesData } from "@/data/services";
+import EmailLink from "@/components/EmailLink";
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -124,12 +125,7 @@ export default function Contact() {
                   <Mail className="mt-0.5 h-4 w-4 shrink-0 text-terracotta" />
                   <div>
                     <p className="font-semibold text-charcoal">Email</p>
-                    <a
-                      href={`mailto:${businessConfig.email}`}
-                      className="break-all transition-colors hover:text-terracotta hover:underline"
-                    >
-                      {businessConfig.email}
-                    </a>
+                    <EmailLink className="break-all transition-colors hover:text-terracotta hover:underline" />
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
