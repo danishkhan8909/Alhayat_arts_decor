@@ -3,7 +3,6 @@
  */
 
 const siteImageFiles = [
-  "nasru-on-site.jpg",
   "WhatsApp Image 2026-12-25 at 11.43.59 AM.jpeg",
   "WhatsApp Image 2026-12-25 at 11.44.00 AM.jpeg",
   "WhatsApp Image 2026-12-25 at 11.44.00 AM (1).jpeg",
