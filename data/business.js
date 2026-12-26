@@ -22,13 +22,13 @@ export const businessConfig = {
   // Business email
   email: "siddiquinasru215@gmail.com",
 
-  // Business address placeholder
-  address: "Shop No. 12, Craft & Decor Market, Main Road (Address Placeholder)",
+  // Business address
+  address: "Vadala Sewri Gadi Adda, Haji Bander Road, 400015",
   serviceArea: "Serving Local Residential & Commercial Spaces",
   workingHours: "Mon – Sat: 9:00 AM – 8:00 PM",
 
-  // Google Maps placeholder link
-  googleMapsUrl: "https://maps.google.com/?q=Alhayat+Design+Studio",
+  // Google Maps link
+  googleMapsUrl: "https://maps.google.com/?q=Vadala+Sewri+Gadi+Adda,+Haji+Bander+Road,+400015",
 
   // Social media links
   social: {

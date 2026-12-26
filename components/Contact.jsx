@@ -144,16 +144,15 @@ export default function Contact() {
               </div>
             </div>
 
-            {/* Google Maps Placeholder */}
+            {/* Google Maps Location */}
             <div className="overflow-hidden rounded-3xl border border-sand bg-beige/70 p-6">
               <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-terracotta/40 bg-cream/80 px-6 py-10 text-center">
                 <MapPin className="h-8 w-8 text-terracotta" />
                 <p className="mt-3 font-serif text-lg font-semibold text-charcoal">
-                  Google Maps Location Placeholder
+                  Studio Location
                 </p>
                 <p className="mt-1 max-w-xs text-xs text-charcoal-muted">
-                  Embed your exact Google Maps location here or link customers
-                  directly to your studio pin.
+                  {businessConfig.address}
                 </p>
                 <a
                   href={businessConfig.googleMapsUrl}
