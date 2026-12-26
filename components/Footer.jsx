@@ -119,12 +119,8 @@ export default function Footer() {
               <li className="flex items-start gap-2.5">
                 <Mail className="mt-0.5 h-4 w-4 shrink-0 text-terracotta" />
                 <a
-                  href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
-                    businessConfig.email
-                  )}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="break-all transition-colors hover:text-terracotta"
+                  href={`mailto:${businessConfig.email}`}
+                  className="break-all transition-colors hover:text-terracotta hover:underline"
                 >
                   {businessConfig.email}
                 </a>

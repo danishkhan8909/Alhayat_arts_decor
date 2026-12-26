@@ -125,11 +125,7 @@ export default function Contact() {
                   <div>
                     <p className="font-semibold text-charcoal">Email</p>
                     <a
-                      href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
-                        businessConfig.email
-                      )}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href={`mailto:${businessConfig.email}`}
                       className="break-all transition-colors hover:text-terracotta hover:underline"
                     >
                       {businessConfig.email}
