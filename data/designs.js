@@ -80,9 +80,9 @@ export const designsData = [
     id: "design-9",
     title: "Classic White Cornice & Wall Molding",
     category: "Painting",
-    image: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.13 PM.jpeg"),
-    aspect: "wide",
-    description: "Smooth satin-white interior painting with classic carved POP cornices and wall frames.",
+    image: "/images2/classic-arch-molding.jpg",
+    aspect: "tall",
+    description: "Warm cream interior wall painting with classic arched doorway, fireplace molding, and POP cornice.",
   },
   {
     id: "design-10",
