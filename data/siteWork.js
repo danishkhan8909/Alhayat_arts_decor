@@ -27,7 +27,6 @@ const siteImageFiles = [
   "WhatsApp Image 2026-12-25 at 11.44.11 AM.jpeg",
   "WhatsApp Image 2026-12-25 at 11.44.12 AM.jpeg",
   "WhatsApp Image 2026-12-25 at 11.44.12 AM (1).jpeg",
-  "WhatsApp Image 2026-12-25 at 11.44.13 AM.jpeg",
 ];
 
 const siteVideoFiles = [
