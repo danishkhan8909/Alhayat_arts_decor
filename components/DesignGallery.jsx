@@ -4,12 +4,6 @@ import { useState, useEffect, useCallback } from "react";
 import { X, ZoomIn, ChevronLeft, ChevronRight } from "lucide-react";
 import { designCategories, designsData } from "@/data/designs";
 
-const aspectClasses = {
-  tall: "aspect-[3/4]",
-  wide: "aspect-[4/3]",
-  square: "aspect-square",
-};
-
 export default function DesignGallery() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [lightboxIndex, setLightboxIndex] = useState(null);
@@ -94,12 +88,12 @@ export default function DesignGallery() {
           })}
         </div>
 
-        {/* Masonry Portfolio Grid */}
-        <div className="mt-12 columns-1 gap-6 space-y-6 sm:columns-2 lg:columns-3">
+        {/* Uniform Portfolio Grid */}
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {filteredDesigns.map((design, idx) => (
             <div
               key={design.id}
-              className="group relative break-inside-avoid overflow-hidden rounded-2xl border border-sand bg-beige shadow-sm transition-all duration-300 hover:shadow-xl animate-fade-in"
+              className="group relative overflow-hidden rounded-2xl border border-sand bg-beige shadow-sm transition-all duration-300 hover:shadow-xl animate-fade-in"
             >
               <button
                 type="button"
@@ -107,11 +101,7 @@ export default function DesignGallery() {
                 aria-label={`View ${design.title} in full size`}
                 className="block w-full text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta"
               >
-                <div
-                  className={`relative w-full overflow-hidden ${
-                    aspectClasses[design.aspect] || "aspect-[4/3]"
-                  }`}
-                >
+                <div className="relative aspect-[4/3] w-full overflow-hidden">
                   <img
                     src={design.image}
                     alt={design.title}
