@@ -1,0 +1,28 @@
+# robots.txt for https://www.alhayatarts.in/
+# Allow search engine and AI search crawlers full access to public pages and media
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: *
+Disallow: /feed
+Disallow: /comments/feed
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+
+Sitemap: https://www.alhayatarts.in/sitemap.xml

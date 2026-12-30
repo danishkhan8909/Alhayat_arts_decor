@@ -2,7 +2,8 @@ import { Check, MessageCircle } from "lucide-react";
 import { servicesData } from "@/data/services";
 import { getWhatsAppUrl } from "@/data/business";
 
-export default function Services() {
+export default function Services({ headingAs = "h2" }) {
+  const Heading = headingAs;
   return (
     <section id="services" className="bg-beige/60 py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -11,9 +12,9 @@ export default function Services() {
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-terracotta">
             What We Do
           </span>
-          <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
+          <Heading className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
             Our Specialized Services
-          </h2>
+          </Heading>
           <p className="mt-3 text-base text-charcoal-muted sm:text-lg">
             From rich wall textures and crisp interior painting to sculpted POP
             ceilings and complete room makeovers.
@@ -36,6 +37,8 @@ export default function Services() {
                   <img
                     src={service.image}
                     alt={service.title}
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>

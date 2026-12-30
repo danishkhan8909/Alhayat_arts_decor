@@ -1,38 +1,87 @@
+import Script from "next/script";
 import "./globals.css";
-import { businessConfig } from "@/data/business";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
+import { seoConfig, SITE_URL } from "@/lib/seo";
+import { getGlobalSchemaGraph } from "@/lib/structured-data";
+
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#faf7f2",
+};
 
 export const metadata = {
-  title: `${businessConfig.name} | Painting, POP False Ceiling & Interior Design`,
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: "Alhayat Arts | POP Ceiling, Painting & Interior Design Mumbai",
+    template: "%s",
+  },
   description:
-    "Alhayat Art & Decor offers bespoke interior & exterior painting, POP & gypsum false ceilings, decorative wall textures, and home interior design services.",
-  keywords: [
-    "Alhayat Art & Decor",
-    "Interior Painting",
-    "Exterior Painting",
-    "POP False Ceiling",
-    "Gypsum Ceiling",
-    "Wall Texture Painting",
-    "Wall Decoration",
-    "Interior Designing",
-  ],
+    "Alhayat Art & Decor offers POP false ceilings, interior design, wall decoration, texture painting and home painting services in Mumbai. Explore our work and contact us.",
+  applicationName: seoConfig.brandName,
+  authors: [{ name: seoConfig.founderName, url: `${SITE_URL}/about` }],
+  creator: seoConfig.brandName,
+  publisher: seoConfig.brandName,
   icons: {
     icon: "/logo/alhayat-logo.svg",
+    shortcut: "/logo/alhayat-logo.svg",
+    apple: "/logo/alhayat-logo.svg",
   },
   openGraph: {
-    title: `${businessConfig.name} | Transform Your Space with Art & Creativity`,
-    description: businessConfig.description,
+    title: "Alhayat Arts | POP Ceiling, Painting & Interior Design Mumbai",
+    description:
+      "Alhayat Art & Decor offers POP false ceilings, interior design, wall decoration, texture painting and home painting services in Mumbai. Explore our work and contact us.",
+    url: `${SITE_URL}/`,
+    siteName: seoConfig.brandName,
+    images: [
+      {
+        url: seoConfig.defaultOgImage,
+        width: 1200,
+        height: 630,
+        alt: "Alhayat Art & Decor — POP False Ceiling, Painting & Interior Design in Mumbai",
+      },
+    ],
+    locale: seoConfig.locale,
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Alhayat Arts | POP Ceiling, Painting & Interior Design Mumbai",
+    description:
+      "Alhayat Art & Decor offers POP false ceilings, interior design, wall decoration, texture painting and home painting services in Mumbai.",
+    images: [seoConfig.defaultOgImage],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  alternates: {
+    canonical: `${SITE_URL}/`,
   },
 };
 
 export default function RootLayout({ children }) {
+  const globalSchema = getGlobalSchemaGraph();
+
   return (
     <html lang="en" suppressHydrationWarning>
-      <body
-        suppressHydrationWarning
-        className="bg-cream text-charcoal selection:bg-terracotta selection:text-white"
-      >
+      <body className="bg-cream text-charcoal selection:bg-terracotta selection:text-white">
         {children}
+        <GoogleAnalytics />
+        <Script
+          id="schema-local-business"
+          type="application/ld+json"
+          strategy="afterInteractive"
+        >
+          {JSON.stringify(globalSchema)}
+        </Script>
       </body>
     </html>
   );

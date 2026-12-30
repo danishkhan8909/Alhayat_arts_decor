@@ -21,7 +21,8 @@ const highlights = [
   },
 ];
 
-export default function About() {
+export default function About({ headingAs = "h2" }) {
+  const Heading = headingAs;
   return (
     <section id="about" className="bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -33,6 +34,8 @@ export default function About() {
                 <img
                   src="/images/owner-alhayat.jpg"
                   alt="Nasru Siddique — Founder of Alhayat Art & Decor"
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover object-top brightness-[1.03] contrast-[1.06] saturate-[1.04] transition-transform duration-700 hover:scale-105"
                 />
                 <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal/25 via-transparent to-transparent" />
@@ -60,9 +63,9 @@ export default function About() {
               <span className="inline-block text-xs font-semibold uppercase tracking-widest text-terracotta">
                 About Alhayat Art & Decor
               </span>
-              <h2 className="font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
+              <Heading className="font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
                 Creativity That Transforms Spaces
-              </h2>
+              </Heading>
               <p className="text-base leading-relaxed text-charcoal-muted sm:text-lg">
                 At Alhayat Art & Decor, we turn ordinary spaces into beautiful
                 environments through creative painting, POP work and customized

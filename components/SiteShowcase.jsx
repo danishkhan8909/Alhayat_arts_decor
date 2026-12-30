@@ -15,7 +15,8 @@ import {
 import { sitePhotos, siteVideos } from "@/data/siteWork";
 import { getWhatsAppUrl } from "@/data/business";
 
-export default function SiteShowcase({ previewLimit = null }) {
+export default function SiteShowcase({ previewLimit = null, headingAs = "h2" }) {
+  const Heading = headingAs;
   const [activeTab, setActiveTab] = useState("all");
   const [showAllPhotos, setShowAllPhotos] = useState(previewLimit === null);
   const [lightboxIndex, setLightboxIndex] = useState(null);
@@ -61,9 +62,9 @@ export default function SiteShowcase({ previewLimit = null }) {
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-terracotta">
             Real On-Site Work
           </span>
-          <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
+          <Heading className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
             Live Site Photos &amp; Videos
-          </h2>
+          </Heading>
           <p className="mt-3 text-base text-charcoal-muted sm:text-lg">
             Unfiltered photographs and walkthrough videos directly from our
             completed and ongoing client sites.

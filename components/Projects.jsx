@@ -5,7 +5,8 @@ import { ArrowUpRight, CheckCircle2, MapPin, Clock, X, MessageCircle } from "luc
 import { projectsData } from "@/data/projects";
 import { getWhatsAppUrl } from "@/data/business";
 
-export default function Projects() {
+export default function Projects({ headingAs = "h2" }) {
+  const Heading = headingAs;
   const [selectedProject, setSelectedProject] = useState(null);
 
   useEffect(() => {
@@ -26,9 +27,9 @@ export default function Projects() {
             <span className="inline-block text-xs font-semibold uppercase tracking-widest text-terracotta">
               Featured Case Studies
             </span>
-            <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
+            <Heading className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
               Some of Our Recent Work
-            </h2>
+            </Heading>
           </div>
           <p className="max-w-md text-sm text-charcoal-muted sm:text-base">
             Sample residential transformations showcasing our painting, POP
@@ -47,6 +48,8 @@ export default function Projects() {
                 <img
                   src={project.image}
                   alt={project.title}
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <span className="absolute left-4 top-4 rounded-full bg-cream/95 px-3 py-1 text-xs font-semibold text-charcoal shadow-sm">

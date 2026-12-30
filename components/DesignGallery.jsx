@@ -4,7 +4,8 @@ import { useState, useEffect, useCallback } from "react";
 import { X, ZoomIn, ChevronLeft, ChevronRight } from "lucide-react";
 import { designCategories, designsData } from "@/data/designs";
 
-export default function DesignGallery() {
+export default function DesignGallery({ headingAs = "h2" }) {
+  const Heading = headingAs;
   const [activeCategory, setActiveCategory] = useState("All");
   const [lightboxIndex, setLightboxIndex] = useState(null);
 
@@ -49,9 +50,9 @@ export default function DesignGallery() {
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-terracotta">
             Portfolio Gallery
           </span>
-          <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
+          <Heading className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
             Our Designs &amp; Craftsmanship
-          </h2>
+          </Heading>
           <p className="mt-3 text-base text-charcoal-muted sm:text-lg">
             Browse our curated collection of wall textures, POP ceilings,
             painting finishes, and interior concepts.
@@ -105,6 +106,8 @@ export default function DesignGallery() {
                   <img
                     src={design.image}
                     alt={design.title}
+                    loading="lazy"
+                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
 

@@ -4,7 +4,7 @@ export const servicesData = [
     title: "POP & False Ceiling",
     shortDescription:
       "Precision-crafted Plaster of Paris and gypsum ceilings designed for warm cove lighting and elegance.",
-    image: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.13 PM (1).jpeg"),
+    image: "/images2/ornate-medallion-pop-ceiling.jpeg",
     highlights: [
       "POP ceiling designs",
       "Gypsum ceiling",
@@ -17,7 +17,7 @@ export const servicesData = [
     title: "Interior Designing",
     shortDescription:
       "Thoughtful, harmonious room layouts and custom finishes tailored to your family's lifestyle.",
-    image: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.14 PM (3).jpeg"),
+    image: "/images2/luxury-marble-tv-wall-lounge.jpeg",
     highlights: [
       "Living room designs",
       "Bedroom designs",
@@ -30,7 +30,7 @@ export const servicesData = [
     title: "Wall Decoration",
     shortDescription:
       "Bespoke feature walls combining tactile plaster textures, backlit 3D panels, and artistic detailing.",
-    image: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.16 PM.jpeg"),
+    image: "/images2/backlit-3d-leaf-wall-art.jpeg",
     highlights: [
       "Wall textures",
       "Decorative panels",
@@ -43,7 +43,7 @@ export const servicesData = [
     title: "Painting Services",
     shortDescription:
       "Flawless interior and exterior finishes using durable, low-VOC paints and rich color palettes.",
-    image: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.14 PM (2).jpeg"),
+    image: "/images2/star-geometric-pop-white-room.jpeg",
     highlights: [
       "Interior and exterior painting",
       "Texture painting",

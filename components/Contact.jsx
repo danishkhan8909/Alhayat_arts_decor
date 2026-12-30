@@ -6,7 +6,8 @@ import { businessConfig, getWhatsAppUrl } from "@/data/business";
 import { servicesData } from "@/data/services";
 import EmailLink from "@/components/EmailLink";
 
-export default function Contact() {
+export default function Contact({ headingAs = "h2" }) {
+  const Heading = headingAs;
   const [formData, setFormData] = useState({
     name: "",
     phone: "",
@@ -72,9 +73,9 @@ export default function Contact() {
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-terracotta">
             Get In Touch
           </span>
-          <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
+          <Heading className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
             Let&apos;s Make Your Space Beautiful
-          </h2>
+          </Heading>
           <p className="mt-3 text-base text-charcoal-muted sm:text-lg">
             Share your project details below to send an instant enquiry directly
             on WhatsApp, or call us to schedule a site visit.

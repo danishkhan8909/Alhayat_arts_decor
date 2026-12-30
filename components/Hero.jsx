@@ -6,43 +6,43 @@ import { ArrowRight, Sparkles } from "lucide-react";
 
 const heroSlides = [
   {
-    src: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.09 PM.jpeg"),
+    src: "/images2/layered-living-pop-ceiling.jpeg",
     alt: "Luxury living room with layered POP false ceiling and warm cove lighting",
     category: "POP & Living Room",
     title: "Layered Geometric POP & Warm Cove Ceiling",
   },
   {
-    src: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.14 PM (3).jpeg"),
+    src: "/images2/luxury-marble-tv-wall-lounge.jpeg",
     alt: "Complete modern living room interior with marble TV unit, 3D wall art, and chandelier POP ceiling",
     category: "Interior Design",
     title: "Complete Living Room & Feature Wall",
   },
   {
-    src: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.16 PM.jpeg"),
+    src: "/images2/backlit-3d-leaf-wall-art.jpeg",
     alt: "Sculpted backlit 3D leaf motif decorative feature wall",
     category: "Wall Art & Decor",
     title: "Backlit 3D Sculpted Wall Decoration",
   },
   {
-    src: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.10 PM (1).jpeg"),
+    src: "/images2/botanical-bedroom-fluted-wall.jpeg",
     alt: "Bedroom interior with fluted wood paneling and circular backlit mural",
     category: "Bedroom Interior",
     title: "Fluted Panel & Circular Wall Art Suite",
   },
   {
-    src: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.13 PM (1).jpeg"),
+    src: "/images2/ornate-medallion-pop-ceiling.jpeg",
     alt: "Ornate carved POP ceiling with circular medallion and perimeter cove lighting",
     category: "POP & False Ceiling",
     title: "Carved Medallion POP Ceiling & Moldings",
   },
   {
-    src: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.14 PM (2).jpeg"),
+    src: "/images2/star-geometric-pop-white-room.jpeg",
     alt: "Crisp white interior wall painting with star geometric POP ceiling",
     category: "Painting & POP",
     title: "Crisp Matte Painting & Star POP Ceiling",
   },
   {
-    src: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.11 PM (1).jpeg"),
+    src: "/images2/backlit-3d-bedroom-wall-panels.jpeg",
     alt: "Modern bedroom with backlit 3D geometric wall panels and tray ceiling",
     category: "Wall Texture & Panels",
     title: "3D Backlit Wall Panels & Tray Ceiling",
@@ -141,6 +141,9 @@ export default function Hero() {
                     key={slide.src}
                     src={slide.src}
                     alt={slide.alt}
+                    loading={idx === 0 ? "eager" : "lazy"}
+                    fetchPriority={idx === 0 ? "high" : "auto"}
+                    decoding="async"
                     className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-500 ${
                       idx === activeIndex ? "opacity-100" : "opacity-0 pointer-events-none"
                     }`}

@@ -5,7 +5,7 @@ export const projectsData = [
     category: "Full Interior & POP",
     location: "Residential Living Room",
     duration: "3 Weeks",
-    image: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.09 PM.jpeg"),
+    image: "/images2/layered-living-pop-ceiling.jpeg",
     shortDescription:
       "Complete living room transformation featuring multi-layered geometric POP false ceiling, warm cove lighting, and smooth neutral wall painting.",
     scope: [
@@ -20,7 +20,7 @@ export const projectsData = [
     category: "Interior & Wall Decor",
     location: "Master Bedroom Suite",
     duration: "2 Weeks",
-    image: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.10 PM (1).jpeg"),
+    image: "/images2/botanical-bedroom-fluted-wall.jpeg",
     shortDescription:
       "Serene bedroom makeover combining vertical fluted wall panels, a backlit circular floral art wall, and a sleek POP tray ceiling.",
     scope: [
@@ -35,7 +35,7 @@ export const projectsData = [
     category: "POP, Painting & Decor",
     location: "Luxury Apartment Hall",
     duration: "2.5 Weeks",
-    image: encodeURI("/images2/WhatsApp Image 2026-12-26 at 8.40.14 PM (3).jpeg"),
+    image: "/images2/luxury-marble-tv-wall-lounge.jpeg",
     shortDescription:
       "Bright, refined living space with 3D floral wall frames, illuminated display niches, marble-finish TV wall, and a grand circular POP ceiling.",
     scope: [

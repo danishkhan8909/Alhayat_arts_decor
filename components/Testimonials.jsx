@@ -4,7 +4,8 @@ import { useState } from "react";
 import { Quote, Star, ChevronLeft, ChevronRight } from "lucide-react";
 import { testimonialsData } from "@/data/testimonials";
 
-export default function Testimonials() {
+export default function Testimonials({ headingAs = "h2" }) {
+  const Heading = headingAs;
   const [activeIndex, setActiveIndex] = useState(0);
 
   const prevSlide = () => {
@@ -24,9 +25,9 @@ export default function Testimonials() {
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-terracotta">
             Client Feedback
           </span>
-          <h2 className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
+          <Heading className="mt-2 font-serif text-3xl font-bold tracking-tight text-charcoal sm:text-4xl">
             What Our Customers Say
-          </h2>
+          </Heading>
           <p className="mt-3 text-base text-charcoal-muted sm:text-lg">
             Honest words from homeowners who trusted us with their walls,
             ceilings, and interiors.
