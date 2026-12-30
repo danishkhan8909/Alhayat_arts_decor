@@ -23,9 +23,13 @@ export const metadata = {
   creator: seoConfig.brandName,
   publisher: seoConfig.brandName,
   icons: {
-    icon: "/logo/alhayat-logo.svg",
-    shortcut: "/logo/alhayat-logo.svg",
-    apple: "/logo/alhayat-logo.svg",
+    icon: [
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/icon-192x192.png", sizes: "192x192", type: "image/png" },
+      { url: "/logo/alhayat-logo.svg", type: "image/svg+xml" },
+    ],
+    shortcut: "/favicon-48x48.png",
+    apple: "/apple-touch-icon.png",
   },
   openGraph: {
     title: "Alhayat Arts | POP Ceiling, Painting & Interior Design Mumbai",
